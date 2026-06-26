@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Randomquotegenerator</title>
+</head>
+<body>
+    <center>
+        <h1>Random quote genrator</h1></h>
+        <p id="quote">click the button oto get he quote</p>
+        <button onclick="getQuote()">add quote</button>
+    </center>
+    <script>
+        let po=document.getElementById("quote")
+        function getQuote(){
+            let quotes=["health is wealth","work is worship","there is no shortcut for eveything","to good be good"]
+            let randomIndex=Math.floor(Math.random()*quotes.length)
+            po.textContent=quotes[randomIndex];
+        }
+    </script>
+</body>
+</html>

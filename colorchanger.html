@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>colorchanger</title>
+</head>
+<body>
+    <center>color changer 
+        <button onclick="changeColor()">CHNAGE COLOR</button>
+    </center>
+    <script>
+        function changeColor(){
+            let colors=["red",'green','yellow','blue']
+            let randomIndex=Math.floor(Math.random()*colors.length);
+            document.body.style.backgroundColor=colors[randomIndex]
+        }
+    </script>
+</body>
+</html>

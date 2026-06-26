@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI CALCULATOR</title>
+</head>
+<body>
+   <CENTER>
+    <div class="container">
+    <h1>BMI CALCULATOR</h1>
+    <input type="number" id="text" placeholder="weight(kg)">
+    <input type="number" id="height" placeholder="height(cm)">
+    <button onclick="calculateBMI()">caluclate</button>
+    <h2 id="result"></h2>
+    <h3 id="underW"></h3>
+    </div>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: lightblue;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+        .container{
+            background-color:lightcoral;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgb(red, green, blue);
+            width:320px;
+            text-align: center;
+        }
+        h1{
+            color:lightslategrey;
+            margin-bottom: 20px;
+        }
+        input{
+            width:90%;
+            padding:10px;
+            margin:10px,0;
+            border:2px solid #ddd;
+            border-radius:8px;
+            font-size:16px;
+            transition: 0.35em;
+        }
+    </style>
+    <script>
+     
+     function calculateBMI(){
+        let weight=document.getElementById("text").value
+     let height=document.getElementById("height").value
+        let result=document.getElementById("result")
+        let bmi=weight/(height*height)
+        result.innerText=bmi.toFixed(2)
+        if(bmi<18.5){
+            let underW=document.getElementById("underW")
+            underW.innerText="underweight"
+        }else{
+            underW.innerText="overweight"
+        }
+     }
+    </script>
+   </CENTER> 
+</body>
+</html>

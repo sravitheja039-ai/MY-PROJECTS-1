@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todolist</title>
+</head>
+<body>
+    <center>
+        <h1>todolist</h1>
+        <input type="text" id="text" placeholder="enter the task">
+        <button onclick="add()">ADD TASK</button>
+        <button onclick="dele()">delete button</button>
+        <ul id="list"></ul>
+        <SCRIPT>
+        let list = document.getElementById("list");
+
+function add() {
+    let text = document.getElementById("text").value;
+
+    if (text !== "") {
+        let li = document.createElement("li");
+        li.textContent = text + " ";
+
+        let btn = document.createElement("button");
+        btn.textContent = "Delete";
+
+        btn.onclick = function() {
+            li.remove();
+        };
+
+        li.appendChild(btn);
+        list.appendChild(li);
+
+        document.getElementById("text").value = "";
+    }
+}
+        </SCRIPT>
+    </center>
+</body>
+</html>
